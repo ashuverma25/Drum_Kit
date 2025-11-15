@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #652afa;
+    background: linear-gradient(nulldeg, rgba(101, 42, 250, 0.96) 0%, rgba(252, 70, 107, 1) 100%);
+    /* background-color: plum; */
+    /* background: #652afa;
+    background: radial-gradient(circle, rgba(101, 42, 250, 0.96) 20%, rgba(252, 70, 107, 1) 100%); */
+}
+
+header{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+}
+
+header h1{
+    
+    font-family: "Lavishly Yours", cursive;
+  font-weight: bolder;
+  font-style: normal;
+    font-size: 60px;
+
+}
+
+div{
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    align-items: center;
+}
+
+button{
+    height: 125px;
+    width: 125px;
+    border-radius: 20px;
+}
+
+.w{
+    background-image: url(/Photo/crash.png);
+    background-size: cover;
+    
+
+}
+.a{
+    background-image: url(/Photo/kick.png);
+    background-size: cover;
+    
+    
+}
+.s{
+    background-image: url(/Photo/snare.png);
+    background-size: cover;
+    
+    
+}
+.d{
+    background-image: url(/Photo/tom1.png);
+    background-size: cover;
+    
+}
+.j{
+    background-image: url(/Photo/tom2.png);
+    background-size: cover;
+    
+}
+.k{
+    background-image: url(/Photo/tom3.png);
+    background-size: cover;
+    
+}
+.l{
+    background-image: url(/Photo/tom4.png);
+    background-size: cover;
+    ba
+    
+}
+
+
+div button h1{
+    font-family: "Lavishly Yours", cursive;
+    font-weight: bolder;
+    font-style: normal;
+    font-size: 50px;
+}
+footer{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer h3{
+    font-family: "Lavishly Yours", cursive;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 50px;
+
+}
+
+.pressed {
+  box-shadow: 0 3px 4px 0 #DBEDF3;
+  opacity: 0.5;
+}
+
